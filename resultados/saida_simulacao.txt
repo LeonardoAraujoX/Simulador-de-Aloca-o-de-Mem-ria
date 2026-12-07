@@ -1,0 +1,22 @@
+==============================================================
+  SIMULADOR DE ALOCAÇÃO DE MEMÓRIA (lista encadeada)
+  Memória: 1000 unidades | 100 s por execução | 2 proc/s (10..50 un.)
+  Execuções por algoritmo: 100 | semente base: 2026
+==============================================================
+  First Fit  concluído: 100 execuções em 100,8 ms
+  Next Fit   concluído: 100 execuções em 43,2 ms
+  Best Fit   concluído: 100 execuções em 37,7 ms
+  Worst Fit  concluído: 100 execuções em 39,6 ms
+
+MÉDIAS DE 100 EXECUÇÕES (± desvio padrão)
+Métrica                      | First Fit        | Next Fit         | Best Fit         | Worst Fit        
+---------------------------------------------------------------------------------------------------------
+Processos alocados           |  179,57 ± 5,19   |  179,67 ± 5,19   |  181,09 ± 5,54   |  177,86 ± 5,32   
+Processos descartados        |   20,43 ± 5,19   |   20,33 ± 5,19   |   18,91 ± 5,54   |   22,14 ± 5,32   
+Taxa de sucesso (%)          |   89,79 ± 2,59   |   89,84 ± 2,59   |   90,55 ± 2,77   |   88,93 ± 2,66   
+Ocupação média (%)           |   58,05 ± 3,77   |   57,33 ± 3,80   |   59,27 ± 4,02   |   54,15 ± 3,55   
+Blocos livres (média)        |    9,85 ± 0,81   |   10,11 ± 0,81   |    9,50 ± 0,84   |   10,10 ± 0,70   
+Maior bloco livre (média)    |  290,07 ± 39,52  |  199,93 ± 27,03  |  293,46 ± 40,21  |  177,74 ± 21,29  
+Blocos examinados/tentativa  |   18,85 ± 1,67   |    8,97 ± 1,62   |   28,55 ± 2,20   |   29,27 ± 2,06   
+
+Arquivos gerados em: C:\Users\Laptop\Desktop\Fase 2-SO\resultados

@@ -1,0 +1,29 @@
+algoritmo,metrica,media,desvio_padrao
+First Fit,Processos alocados,179.5700,5.1859
+First Fit,Processos descartados,20.4300,5.1859
+First Fit,Taxa de sucesso (%),89.7850,2.5930
+First Fit,Ocupação média (%),58.0480,3.7707
+First Fit,Blocos livres (média),9.8548,0.8089
+First Fit,Maior bloco livre (média),290.0701,39.5150
+First Fit,Blocos examinados/tentativa,18.8519,1.6727
+Next Fit,Processos alocados,179.6700,5.1856
+Next Fit,Processos descartados,20.3300,5.1856
+Next Fit,Taxa de sucesso (%),89.8350,2.5928
+Next Fit,Ocupação média (%),57.3316,3.8042
+Next Fit,Blocos livres (média),10.1060,0.8140
+Next Fit,Maior bloco livre (média),199.9350,27.0304
+Next Fit,Blocos examinados/tentativa,8.9748,1.6168
+Best Fit,Processos alocados,181.0900,5.5379
+Best Fit,Processos descartados,18.9100,5.5379
+Best Fit,Taxa de sucesso (%),90.5450,2.7690
+Best Fit,Ocupação média (%),59.2739,4.0206
+Best Fit,Blocos livres (média),9.4962,0.8439
+Best Fit,Maior bloco livre (média),293.4616,40.2070
+Best Fit,Blocos examinados/tentativa,28.5500,2.2018
+Worst Fit,Processos alocados,177.8600,5.3220
+Worst Fit,Processos descartados,22.1400,5.3220
+Worst Fit,Taxa de sucesso (%),88.9300,2.6610
+Worst Fit,Ocupação média (%),54.1487,3.5465
+Worst Fit,Blocos livres (média),10.1018,0.7033
+Worst Fit,Maior bloco livre (média),177.7434,21.2920
+Worst Fit,Blocos examinados/tentativa,29.2717,2.0609

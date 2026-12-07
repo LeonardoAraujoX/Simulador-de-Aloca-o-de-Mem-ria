@@ -1,0 +1,100 @@
+
+##############  FIRST FIT  ##############
+
+--- First Fit | segundo 1 ---
+  + P1(38) alocado no endereço 0 (1 blocos examinados)
+  + P2(11) alocado no endereço 38 (2 blocos examinados)
+  - P2(11) removido (buracos adjacentes unidos)
+  - P1(38) removido (buracos adjacentes unidos)
+  Memória: [H 0 1000]
+  Ocupação 0,0% | buracos 1 | maior buraco 1000
+
+--- First Fit | segundo 2 ---
+  + P3(17) alocado no endereço 0 (1 blocos examinados)
+  + P4(32) alocado no endereço 17 (2 blocos examinados)
+  - P4(32) removido (buracos adjacentes unidos)
+  - P3(17) removido (buracos adjacentes unidos)
+  Memória: [H 0 1000]
+  Ocupação 0,0% | buracos 1 | maior buraco 1000
+
+--- First Fit | segundo 3 ---
+  + P5(45) alocado no endereço 0 (1 blocos examinados)
+  + P6(46) alocado no endereço 45 (2 blocos examinados)
+  - P6(46) removido (buracos adjacentes unidos)
+  Memória: [P5 0 45] -> [H 45 955]
+  Ocupação 4,5% | buracos 1 | maior buraco 955
+
+##############  NEXT FIT  ##############
+
+--- Next Fit | segundo 1 ---
+  + P1(38) alocado no endereço 0 (1 blocos examinados)
+  + P2(11) alocado no endereço 38 (1 blocos examinados)
+  - P2(11) removido (buracos adjacentes unidos)
+  - P1(38) removido (buracos adjacentes unidos)
+  Memória: [H 0 1000]
+  Ocupação 0,0% | buracos 1 | maior buraco 1000
+
+--- Next Fit | segundo 2 ---
+  + P3(17) alocado no endereço 0 (1 blocos examinados)
+  + P4(32) alocado no endereço 17 (1 blocos examinados)
+  - P4(32) removido (buracos adjacentes unidos)
+  - P3(17) removido (buracos adjacentes unidos)
+  Memória: [H 0 1000]
+  Ocupação 0,0% | buracos 1 | maior buraco 1000
+
+--- Next Fit | segundo 3 ---
+  + P5(45) alocado no endereço 0 (1 blocos examinados)
+  + P6(46) alocado no endereço 45 (1 blocos examinados)
+  - P6(46) removido (buracos adjacentes unidos)
+  Memória: [P5 0 45] -> [H 45 955]
+  Ocupação 4,5% | buracos 1 | maior buraco 955
+
+##############  BEST FIT  ##############
+
+--- Best Fit | segundo 1 ---
+  + P1(38) alocado no endereço 0 (1 blocos examinados)
+  + P2(11) alocado no endereço 38 (2 blocos examinados)
+  - P2(11) removido (buracos adjacentes unidos)
+  - P1(38) removido (buracos adjacentes unidos)
+  Memória: [H 0 1000]
+  Ocupação 0,0% | buracos 1 | maior buraco 1000
+
+--- Best Fit | segundo 2 ---
+  + P3(17) alocado no endereço 0 (1 blocos examinados)
+  + P4(32) alocado no endereço 17 (2 blocos examinados)
+  - P4(32) removido (buracos adjacentes unidos)
+  - P3(17) removido (buracos adjacentes unidos)
+  Memória: [H 0 1000]
+  Ocupação 0,0% | buracos 1 | maior buraco 1000
+
+--- Best Fit | segundo 3 ---
+  + P5(45) alocado no endereço 0 (1 blocos examinados)
+  + P6(46) alocado no endereço 45 (2 blocos examinados)
+  - P6(46) removido (buracos adjacentes unidos)
+  Memória: [P5 0 45] -> [H 45 955]
+  Ocupação 4,5% | buracos 1 | maior buraco 955
+
+##############  WORST FIT  ##############
+
+--- Worst Fit | segundo 1 ---
+  + P1(38) alocado no endereço 0 (1 blocos examinados)
+  + P2(11) alocado no endereço 38 (2 blocos examinados)
+  - P2(11) removido (buracos adjacentes unidos)
+  - P1(38) removido (buracos adjacentes unidos)
+  Memória: [H 0 1000]
+  Ocupação 0,0% | buracos 1 | maior buraco 1000
+
+--- Worst Fit | segundo 2 ---
+  + P3(17) alocado no endereço 0 (1 blocos examinados)
+  + P4(32) alocado no endereço 17 (2 blocos examinados)
+  - P4(32) removido (buracos adjacentes unidos)
+  - P3(17) removido (buracos adjacentes unidos)
+  Memória: [H 0 1000]
+  Ocupação 0,0% | buracos 1 | maior buraco 1000
+
+--- Worst Fit | segundo 3 ---
+  + P5(45) alocado no endereço 0 (1 blocos examinados)
+  + P6(46) alocado no endereço 45 (2 blocos examinados)
+  - P6(46) removido (buracos adjacentes unidos)
+  Memória: [P5 0 45] -> [H 45 955]
+  Ocupação 4,5% | buracos 1 | maior buraco 955

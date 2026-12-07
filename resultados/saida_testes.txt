@@ -1,0 +1,5 @@
+OK  First Fit
+OK  Next Fit
+OK  Best Fit
+OK  Worst Fit
+Todos os testes passaram.
