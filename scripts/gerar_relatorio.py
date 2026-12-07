@@ -133,7 +133,12 @@ sub.add_run("Comparação dos algoritmos First Fit, Next Fit, Best Fit e Worst F
 sub.add_run("Sistemas Operacionais — Relatório do Projeto").font.size = Pt(11)
 info = doc.add_paragraph()
 info.alignment = WD_ALIGN_PARAGRAPH.CENTER
-info.add_run("Integrantes: ______________________________\n").font.size = Pt(10)
+info.add_run("Professora: Roberta\n\n").font.size = Pt(11)
+info.add_run("Alunos:\n").bold = True
+for nome in ["Carlos Adrians Araujo Damacena", "Jennifer de Sousa", "Kallyl Cantalice",
+             "Leonardo Lucas Braz Araújo", "Miguel Oliveira Kanuto Menezes"]:
+    info.add_run(nome + "\n").font.size = Pt(11)
+info.add_run("\n")
 info.add_run("Repositório: github.com/LeonardoAraujoX/Simulador-de-Aloca-o-de-Mem-ria").font.size = Pt(10)
 
 # ------------------------------------------------------------------ 1

@@ -4,6 +4,11 @@ Simulador de gerenciamento de memória com partições variáveis que implementa
 **First Fit**, **Next Fit**, **Best Fit** e **Worst Fit**. A memória (1.000 unidades) é representada por uma
 **lista encadeada** de segmentos livres e ocupados, com união de buracos adjacentes na desalocação.
 
+**Professora:** Roberta
+
+**Alunos:** Carlos Adrians Araujo Damacena, Jennifer de Sousa, Kallyl Cantalice, Leonardo Lucas Braz Araújo,
+Miguel Oliveira Kanuto Menezes
+
 ## Entregas
 
 | Item | Local |
