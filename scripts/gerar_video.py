@@ -329,9 +329,9 @@ def ler(arq):
 
 terminal("Compilação e testes de consistência", "4. Execução",
          "javac -encoding UTF-8 -d bin src/simulador/*.java ; java -cp bin simulador.TesteMemoria",
-         ler("saida_testes.txt"), 2, 7, tamanho=19,
-         legenda_txt="O teste executa milhares de alocações/desalocações e verifica: segmentos contíguos, soma = 1.000 unidades, "
-                     "nenhum par de buracos adjacentes (união sempre feita) e que nenhum processo é descartado havendo buraco suficiente.")
+         ler("saida_testes.txt"), 2, 8, tamanho=17,
+         legenda_txt="Os testes conferem os 4 casos de união, comparam cada escolha dos algoritmos com uma implementação de referência, "
+                     "verificam a consistência da lista e as regras da simulação (2 chegadas e 1–2 remoções por segundo, 100 s).")
 
 demo = ler("saida_demo.txt")
 fim_ff = next(i for i, l in enumerate(demo) if "NEXT FIT" in l)

@@ -1,4 +1,4 @@
-# Simulador de Alocação de Memória
+﻿# Simulador de Alocação de Memória
 
 Simulador de gerenciamento de memória com partições variáveis que implementa, executa e compara os algoritmos
 **First Fit**, **Next Fit**, **Best Fit** e **Worst Fit**. A memória (1.000 unidades) é representada por uma
@@ -16,7 +16,7 @@ Miguel Oliveira Kanuto Menezes
 | Código-fonte (Java) | [`src/simulador/`](src/simulador) |
 | Relatório | [`relatorio/Relatorio_Simulador_Alocacao_Memoria.docx`](relatorio/Relatorio_Simulador_Alocacao_Memoria.docx) |
 | Gráficos | [`relatorio/graficos/`](relatorio/graficos) |
-| Vídeo de apresentação (6min35s, sem áudio) | [`video/apresentacao_simulador.mp4`](video/apresentacao_simulador.mp4) |
+| Vídeo de apresentação (6min37s, sem áudio) | [`video/apresentacao_simulador.mp4`](video/apresentacao_simulador.mp4) |
 | Resultados brutos (CSV/JSON) | [`resultados/`](resultados) |
 
 ## Como executar

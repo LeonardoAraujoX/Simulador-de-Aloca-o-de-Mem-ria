@@ -3,10 +3,10 @@
   Memória: 1000 unidades | 100 s por execução | 2 proc/s (10..50 un.)
   Execuções por algoritmo: 100 | semente base: 2026
 ==============================================================
-  First Fit  concluído: 100 execuções em 100,8 ms
-  Next Fit   concluído: 100 execuções em 43,2 ms
-  Best Fit   concluído: 100 execuções em 37,7 ms
-  Worst Fit  concluído: 100 execuções em 39,6 ms
+  First Fit  concluído: 100 execuções em 82,2 ms
+  Next Fit   concluído: 100 execuções em 41,2 ms
+  Best Fit   concluído: 100 execuções em 269,1 ms
+  Worst Fit  concluído: 100 execuções em 28,6 ms
 
 MÉDIAS DE 100 EXECUÇÕES (± desvio padrão)
 Métrica                      | First Fit        | Next Fit         | Best Fit         | Worst Fit        

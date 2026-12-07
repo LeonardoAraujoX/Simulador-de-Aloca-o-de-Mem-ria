@@ -33,7 +33,7 @@ public class Main {
                 default -> { System.err.println("Argumento desconhecido: " + args[i]); return; }
             }
         }
-        PrintStream out = new PrintStream(System.out, true, StandardCharsets.UTF_8);
+        PrintStream out = saidaConsole();
 
         if (segundosDemo > 0) {
             demonstracao(out, sementeBase, segundosDemo);
@@ -71,6 +71,11 @@ public class Main {
         imprimirTabela(out, algoritmos, resultados);
         salvarCsvs(saida, algoritmos, resultados);
         out.println("\nArquivos gerados em: " + saida.toAbsolutePath());
+    }
+
+    /** No terminal usa a codificação do console; redirecionado para arquivo/pipe usa UTF-8 (acentos corretos). */
+    static PrintStream saidaConsole() {
+        return System.console() != null ? System.out : new PrintStream(System.out, true, StandardCharsets.UTF_8);
     }
 
     // ------------------------------------------------------------------------------------------

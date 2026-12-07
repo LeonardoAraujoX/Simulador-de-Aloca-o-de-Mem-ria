@@ -1,5 +1,8 @@
-OK  First Fit
-OK  Next Fit
-OK  Best Fit
-OK  Worst Fit
-Todos os testes passaram.
+OK  União de buracos (4 casos)
+OK  Escolhas conhecidas de cada algoritmo e descarte com memória cheia
+OK  First Fit (lista consistente e escolhas iguais à referência)
+OK  Next Fit (lista consistente e escolhas iguais à referência)
+OK  Best Fit (lista consistente e escolhas iguais à referência)
+OK  Worst Fit (lista consistente e escolhas iguais à referência)
+OK  Simulação (200 processos/execução, 2 chegadas e 1-2 remoções por segundo, 100 s, reprodutível)
+Todos os testes passaram (14436285 verificações).

@@ -34,7 +34,9 @@ def regime(a, k):  # média do regime de saturação (t >= 60 s)
 
 
 def br(x, n=2):
-    return f"{x:.{n}f}".replace(".", ",")
+    from decimal import Decimal, ROUND_HALF_UP  # mesmo arredondamento do Java (89,785 -> 89,79)
+    v = Decimal(repr(round(x, 6))).quantize(Decimal(1).scaleb(-n), rounding=ROUND_HALF_UP)
+    return f"{v:.{n}f}".replace(".", ",")
 
 
 def m(a, nome):
